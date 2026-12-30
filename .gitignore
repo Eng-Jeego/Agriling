@@ -1,0 +1,9 @@
+/uploads/products/*
+/uploads/profiles/*
+!/uploads/products/.htaccess
+!/uploads/profiles/.htaccess
+!/uploads/**/.gitkeep
+.DS_Store
+Thumbs.db
+*.log
+/agrilink/
